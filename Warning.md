@@ -1,0 +1,1 @@
+This is a copy of　[go_straight](https://github.com/takkii/go_straight).
