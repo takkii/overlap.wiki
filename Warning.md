@@ -7,4 +7,4 @@ For more information, please read the documentation.
 :h overlap@ja / :h overlap@en
 ```
 
-※ Effort will not betray you, but the road to the truth is long.
+※ It's a nice morning today.
